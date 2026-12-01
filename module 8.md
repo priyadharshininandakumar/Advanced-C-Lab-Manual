@@ -16,19 +16,43 @@ Algorithm:
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
 
+int main()
+{
+    int n;
 
+    printf("Enter a number: ");
+    scanf("%d", &n);
 
+    if(n == 1)
+        printf("one");
+    else if(n == 2)
+        printf("two");
+    else if(n == 3)
+        printf("three");
+    else if(n == 4)
+        printf("four");
+    else if(n == 5)
+        printf("five");
+    else if(n == 6)
+        printf("six");
+    else if(n == 7)
+        printf("seven");
+    else if(n == 8)
+        printf("eight");
+    else if(n == 9)
+        printf("nine");
+    else
+        printf("Greater than 9");
 
+    return 0;
+}
+```
 Output:
 
-
-//paste your output here
-
-
-
-
+<img width="581" height="380" alt="image" src="https://github.com/user-attachments/assets/ab6daf8a-e7d6-47f1-84ea-3cc0fe9a8f87" />
 
 
 Result:
@@ -47,20 +71,39 @@ Algorithm:
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
 
+int main()
+{
+    int n, i;
+    int a[10];
+    int count[4] = {0};
 
+    printf("Enter 10 integers: ");
 
+    for(i = 0; i < 10; i++)
+    {
+        scanf("%d", &a[i]);
+
+        if(a[i] >= 0 && a[i] <= 3)
+        {
+            count[a[i]]++;
+        }
+    }
+
+    for(i = 0; i < 4; i++)
+    {
+        printf("%d ", count[i]);
+    }
+
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="580" height="521" alt="image" src="https://github.com/user-attachments/assets/f146da5b-2f3e-4d5b-82be-fcb5be2c80a3" />
 
 Result:
 Thus, the program is verified successfully
@@ -84,20 +127,101 @@ Free the memory allocated for each string in s Free the memory allocated for s
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
+#include <string.h>
 
+void swap(char *a, char *b)
+{
+    char temp = *a;
+    *a = *b;
+    *b = temp;
+}
 
+void sort(char str[], int n)
+{
+    int i, j;
+    char temp;
 
+    for(i = 0; i < n - 1; i++)
+    {
+        for(j = i + 1; j < n; j++)
+        {
+            if(str[i] > str[j])
+            {
+                temp = str[i];
+                str[i] = str[j];
+                str[j] = temp;
+            }
+        }
+    }
+}
+
+int nextPermutation(char str[], int n)
+{
+    int i, j;
+
+    i = n - 2;
+
+    while(i >= 0 && str[i] >= str[i + 1])
+        i--;
+
+    if(i < 0)
+        return 0;
+
+    j = n - 1;
+
+    while(str[j] <= str[i])
+        j--;
+
+    swap(&str[i], &str[j]);
+
+    for(j = i + 1; j < n; j++)
+    {
+        int k, l;
+        k = j;
+        l = n - 1;
+
+        while(k < l)
+        {
+            swap(&str[k], &str[l]);
+            k++;
+            l--;
+        }
+        break;
+    }
+
+    return 1;
+}
+
+int main()
+{
+    char str[100];
+    int n;
+
+    printf("Enter a string: ");
+    scanf("%s", str);
+
+    n = strlen(str);
+
+    sort(str, n);
+
+    printf("Permutations:\n");
+
+    do
+    {
+        printf("%s\n", str);
+    }
+    while(nextPermutation(str, n));
+
+    return 0;
+}
+
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="577" height="781" alt="image" src="https://github.com/user-attachments/assets/daca7823-63ff-4e9b-82e9-ef7b5d7877ba" />
 
 Result:
 Thus, the program is verified successfully
@@ -116,21 +240,44 @@ Algorithm:
 7.	End
  
 Program:
+```
+#include <stdio.h>
 
-//type your code here
+void printPattern(int n)
+{
+    int i, j;
 
+    for(i = 1; i <= n; i++)
+    {
+        printf("%d ", i);
+    }
+}
 
+int main()
+{
+    int n;
 
+    printf("Enter the value of n: ");
+    scanf("%d", &n);
+
+    printf("Number pattern:\n");
+
+    for(int i = 1; i <= n; i++)
+    {
+        for(int j = 1; j <= i; j++)
+        {
+            printf("%d ", j);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="573" height="730" alt="image" src="https://github.com/user-attachments/assets/f6f1f302-fc36-4176-a700-93f8b9c12861" />
 
 Result:
 Thus, the program is verified successfully
@@ -155,33 +302,35 @@ o	Call the square() function and display the result.
 5.	End.
 
 Program:
+```
+#include <stdio.h>
 
-//type your code here
+int square()
+{
+    int n;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    return n * n;
+}
 
+int main()
+{
+    int result;
 
+    result = square();
 
+    printf("Square of the number = %d", result);
+
+    return 0;
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
+<img width="450" height="365" alt="image" src="https://github.com/user-attachments/assets/40b0d130-c4e1-4987-a481-8015220f2209" />
 
 Result:
 Thus, the program is verified successfully
-
-
-
-
-
-
-
-
-
 
 
 
