@@ -87,7 +87,7 @@ int main()
 ```
 Output:
 
-<img width="767" height="683" alt="image" src="https://github.com/user-attachments/assets/8f752f70-1a33-4c15-a17a-f4519b92c79b" />
+<img width="770" height="506" alt="image" src="https://github.com/user-attachments/assets/a836abe3-79a4-4a75-9c3c-ca36a73cc726" />
 
 
 Result:
