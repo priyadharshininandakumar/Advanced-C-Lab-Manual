@@ -61,8 +61,10 @@ int main()
     return 0;
 }
 ```
+
 Output:
 <img width="937" height="911" alt="image" src="https://github.com/user-attachments/assets/514a424d-fdf8-44dd-99c6-2cb41c74399f" />
+
 Result:
 Thus, the program is verified successfully. 
 EXP NO:2 C PROGRAM FOR PASSING STRUCTURES AS FUNCTION ARGUMENTS AND RETURNING A STRUCTURE FROM A FUNCTION
@@ -125,8 +127,10 @@ int main()
 }
 
 ```
+
 Output:
 <img width="937" height="906" alt="image" src="https://github.com/user-attachments/assets/1124d04f-2ecf-4850-809a-d09636817232" />
+
 Result:
 Thus, the program is verified successfully
 EXP.NO:3 C PROGRAM TO READ A FILE NAME FROM USER AND WRITE THAT FILE USING FOPEN()
@@ -184,8 +188,10 @@ int main()
     return 0;
 }
 ```
+
 Output:
 <img width="635" height="808" alt="image" src="https://github.com/user-attachments/assets/63f2286d-fdfe-46bb-bc81-9887471ce33f" />
+
 Result:
 Thus, the program is verified successfully
 EXP NO:4   PROGRAM TO READ A FILE NAME FROM USER, WRITE THAT FILE AND INSERT TEXT IN TO THAT FILE
@@ -241,8 +247,10 @@ int main()
     return 0;
 }
 ```
+
 Output:
 <img width="591" height="802" alt="image" src="https://github.com/user-attachments/assets/a944a6d2-896e-48c2-a76e-60773c02ebb6" />
+
 Result:
 Thus, the program is verified successfully
 Ex No 5 : C PROGRAM TO DISPLAY STUDENT DETAILS USING STRUCTURE
@@ -334,7 +342,9 @@ int main()
     return 0;
 }
 ```
+
 Output:
 <img width="592" height="802" alt="image" src="https://github.com/user-attachments/assets/94c1cb63-deaa-41cc-9156-e83635374512" />
+
 Result:
 Thus, the program is verified successfully
